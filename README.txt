@@ -1,0 +1,1 @@
+Extract ZIP first. Open the folder in Antigravity. comparison.json is structured data; comparison.md is the analysis; sources/ contains 10 original unique files. PROMPT.txt contains the build instructions. PDF links use relative paths and page anchors. No website is included yet. Keep confidential.

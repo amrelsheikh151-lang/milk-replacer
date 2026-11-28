@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MILK REPLACER — Technical Intelligence Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Clean 3D Top Header -->
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand-wrap">
+        <div class="brand-cube">MR</div>
+        <div>
+          <h1>MILK REPLACER — لوحة الذكاء الفني</h1>
+          <p>مقارنة فنية وغذائية لـ 15 منتج بدائل ألبان العجول وفقاً لأساس البروتين</p>
+        </div>
+      </div>
+      <div class="header-actions no-print">
+        <button class="btn btn-header btn-sm" id="theme-toggle-btn">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-label">الوضع الداكن</span>
+        </button>
+        <button class="btn btn-header btn-sm" id="export-csv-btn">تصدير CSV</button>
+        <button class="btn btn-teal btn-sm" id="print-full-btn">طباعة / حفظ PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3D Pill Navigation Bar (4 Clean Tabs) -->
+  <div class="nav-tabs-bar no-print">
+    <nav class="nav-tabs" id="main-tabs" aria-label="التنقل الرئيسي">
+      <button class="tab-btn active" data-section="overview">1. تقسيم البروتين والنظرة العامة</button>
+      <button class="tab-btn" data-section="products">2. المنتجات والمقارنة التفاعلية</button>
+      <button class="tab-btn" data-section="charts">3. الرسوم البيانية الفنية</button>
+      <button class="tab-btn" data-section="regulatory">4. التنظيم والمستندات الأصلية</button>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <main class="content-area">
+    <section id="sec-overview" class="section-view active"></section>
+    <section id="sec-products" class="section-view"></section>
+    <section id="sec-charts" class="section-view"></section>
+    <section id="sec-regulatory" class="section-view"></section>
+  </main>
+
+  <!-- Product Details Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="pm-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="pm-title">تفاصيل المنتج</h2>
+          <div id="pm-subtitle" style="font-size:12px;color:#cbd5e1;margin-top:2px;"></div>
+        </div>
+        <button class="btn btn-header btn-sm no-print" id="pm-close-btn">إغلاق ✕</button>
+      </div>
+      <div class="modal-body" id="pm-body"></div>
+      <div class="modal-footer no-print" id="pm-footer"></div>
+    </div>
+  </div>
+
+  <!-- PDF Preview Modal -->
+  <div class="modal-backdrop" id="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdfm-title">
+    <div class="modal-dialog xl">
+      <div class="modal-header">
+        <h2 id="pdfm-title">معاينة المستند الأصلي</h2>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <a id="pdfm-newtab" href="#" target="_blank" rel="noopener" class="btn btn-teal btn-sm">فتح في نافذة جديدة</a>
+          <a id="pdfm-download" href="#" download class="btn btn-header btn-sm">تحميل الملف</a>
+          <button class="btn btn-header btn-sm" id="pdfm-close-btn">إغلاق ✕</button>
+        </div>
+      </div>
+      <div class="modal-body" style="padding:12px;display:flex;flex-direction:column;">
+        <iframe id="pdfm-frame" class="pdf-frame" title="PDF Preview"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="chart-tooltip" id="chart-tooltip"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

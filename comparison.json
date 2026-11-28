@@ -1,0 +1,951 @@
+{
+  "as_of": "2026-11-28",
+  "scope": "15 calf products/formulas; 3 companies; 10 unique source files. No independent performance trials or current price validation.",
+  "methodology": "Qualitative provisional priority for early-life feeding: dairy protein source, SMP, protein/fat, functional additives, ash/fibre and age. No validated numerical score. Later-age products should be compared separately. Null = not declared or unresolved; zero only if explicitly stated or inferred from complete ingredient list (Lactostart-B).",
+  "products": [
+    {
+      "id": "mb",
+      "name": "Celtilait MB",
+      "company": "Celtilait / Ouest Elevage",
+      "smp_pct": 55,
+      "protein_pct": 23.07,
+      "fat_pct": 19.07,
+      "ash_pct": 7.707,
+      "fibre_pct": 0.007,
+      "calcium_pct": 1.207,
+      "phosphorus_pct": 0.707,
+      "sodium_pct": 0.507,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "After colostrum; programme starts day 5",
+      "ingredients": "Skimmed milk, whey, palm/copra/rapeseed oils, buttermilk, dextrose, minerals, sorbitol",
+      "notes": "100% dairy proteins claimed; 70% dairy products; acidified; Bacillus blend 2e9 CFU/kg; lysine 1.907%.",
+      "sources": [
+        {
+          "file": "sources/FT Smartfeed Celtilait MB GB.pdf",
+          "url": "sources/FT%20Smartfeed%20Celtilait%20MB%20GB.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/FT Smartfeed Celtilait MB GB.pdf",
+          "url": "sources/FT%20Smartfeed%20Celtilait%20MB%20GB.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "provisional_rank": 1,
+      "mixing": "See source feeding tables; distinguish g/L water from g/L reconstituted milk.",
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 4000,
+        "E_mg": 150,
+        "E_IU": null,
+        "C_mg": 250
+      }
+    },
+    {
+      "id": "super50",
+      "name": "NutriCalf Super 50",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": 50,
+      "protein_pct": 23,
+      "fat_pct": 18,
+      "ash_pct": 6,
+      "fibre_pct": 0,
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 4",
+      "ingredients": "SMP, whey, whey protein concentrate, palm/coconut oils, calcium butyrate, calcium carbonate",
+      "notes": "100% Dairy products wording ambiguous; 3 probiotic strains",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "provisional_rank": 2,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    },
+    {
+      "id": "boost",
+      "name": "SmartBoost",
+      "company": "Celtilait / Ouest Elevage",
+      "smp_pct": 35,
+      "protein_pct": 21.07,
+      "fat_pct": 20.57,
+      "ash_pct": 7.57,
+      "fibre_pct": 0.07,
+      "calcium_pct": 0.87,
+      "phosphorus_pct": 0.77,
+      "sodium_pct": 0.57,
+      "lactose_pct": 45,
+      "price_eur_t_cfr_july_2026": 2598,
+      "age": "Programme starts day 5",
+      "ingredients": "SMP, whey, palm/copra/rapeseed oils, buttermilk, lactose, minerals, Ulva sp., Solieria chordalis",
+      "notes": "100% milk protein claimed; Secure-Milk; +8% ADG supplier claim not independently verified; lactose from quote.",
+      "sources": [
+        {
+          "file": "sources/FT Smartfeed Celtilait SmartBoost GB.pdf",
+          "url": "sources/FT%20Smartfeed%20Celtilait%20SmartBoost%20GB.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/FT Smartfeed Celtilait SmartBoost GB.pdf",
+          "url": "sources/FT%20Smartfeed%20Celtilait%20SmartBoost%20GB.pdf#page=2",
+          "page": 2
+        },
+        {
+          "file": "sources/Offer july 2026-  ELSALHY - EGYPTE.pdf",
+          "url": "sources/Offer%20july%202026-%20%20ELSALHY%20-%20EGYPTE.pdf#page=1",
+          "page": 1
+        }
+      ],
+      "provisional_rank": 3,
+      "mixing": "See source feeding tables; distinguish g/L water from g/L reconstituted milk.",
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 10000,
+        "E_mg": 150,
+        "E_IU": null,
+        "C_mg": 150
+      }
+    },
+    {
+      "id": "premium40",
+      "name": "NutriCalf Premium 40",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": 40,
+      "protein_pct": 23,
+      "fat_pct": 18,
+      "ash_pct": 7,
+      "fibre_pct": "<0.1",
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 4",
+      "ingredients": "SMP, whey, palm/coconut oils, hydrolysed wheat gluten, calcium butyrate, calcium carbonate",
+      "notes": "90% Dairy products wording ambiguous; 3 probiotic strains",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=4",
+          "page": 4
+        }
+      ],
+      "provisional_rank": 4,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    },
+    {
+      "id": "first",
+      "name": "Celtilait First",
+      "company": "Celtilait / Ouest Elevage",
+      "smp_pct": 50,
+      "protein_pct": 22,
+      "fat_pct": 19,
+      "ash_pct": 8,
+      "fibre_pct": 0.1,
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.4,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Programme starts day 5",
+      "ingredients": "SMP, whey, palm/coconut/rapeseed oils, wheat starch and protein, minerals",
+      "notes": "70% dairy products claimed; probiotic count typography unclear.",
+      "sources": [
+        {
+          "file": "sources/3049054 FT SmartFeed First GB.pdf",
+          "url": "sources/3049054%20FT%20SmartFeed%20First%20GB.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/3049054 FT SmartFeed First GB.pdf",
+          "url": "sources/3049054%20FT%20SmartFeed%20First%20GB.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "provisional_rank": 5,
+      "mixing": "See source feeding tables; distinguish g/L water from g/L reconstituted milk.",
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 10000,
+        "E_mg": 85,
+        "E_IU": null,
+        "C_mg": 150
+      }
+    },
+    {
+      "id": "lactop",
+      "name": "Lactostart Premium",
+      "company": "BEWITAL agri",
+      "smp_pct": 30,
+      "protein_pct": 21,
+      "fat_pct": 17,
+      "ash_pct": 7,
+      "fibre_pct": 0.1,
+      "calcium_pct": 1.6,
+      "phosphorus_pct": 1,
+      "sodium_pct": 0.0001,
+      "lactose_pct": 41,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Suckling calves; no start day",
+      "ingredients": "SMP 30%; whey 38.5%; vegetable oil 17%; hydrolyzed wheat protein 6%; wheat starch 3%; dextrose 2.5%; premix 3%",
+      "notes": "Sodium 1 mg/kg and B12 34 mg as printed: verify. Registration expiry inferred 2025-09-08; renewal not supplied. Enterococcus 1e9 and Bacillus blend 1.3e9 CFU/kg.",
+      "sources": [
+        {
+          "file": "sources/Lactostart Premium.pdf",
+          "url": "sources/Lactostart%20Premium.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/Lactostart Premium.pdf",
+          "url": "sources/Lactostart%20Premium.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "provisional_rank": 6,
+      "mixing": "140–160 g/L warm water",
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 5000,
+        "E_mg": 225,
+        "C_mg": 450,
+        "K_mg": 6,
+        "B1_mg": 16,
+        "B2_mg": 16,
+        "B3_mg": 50,
+        "B5_mg": 50,
+        "B6_mg": 8,
+        "B12_mg_as_printed": 34,
+        "biotin_mg": 0.2,
+        "folic_acid_mg": 1,
+        "choline_mg": 1000,
+        "Fe_mg": 100,
+        "Cu_mg": 30,
+        "Zn_mg": 150,
+        "Mn_mg": 75,
+        "I_mg": 1.5,
+        "Se_mg": 0.45
+      }
+    },
+    {
+      "id": "project",
+      "name": "Project Egypt",
+      "company": "Celtilait / Ouest Elevage",
+      "smp_pct": 30,
+      "protein_pct": 21,
+      "fat_pct": 17,
+      "ash_pct": 7,
+      "fibre_pct": 0,
+      "calcium_pct": 0.8,
+      "phosphorus_pct": 0.7,
+      "sodium_pct": 0.6,
+      "lactose_pct": 41,
+      "price_eur_t_cfr_july_2026": 2590,
+      "age": "Not specified",
+      "ingredients": "Detailed ingredient percentages not supplied",
+      "notes": "Proposed formula, not confirmed registered; fibre and SMP from quote; E 225 IU; B12 34 mg as printed; Enterococcus lactis, not same declared name as German product.",
+      "sources": [
+        {
+          "file": "sources/Formule projet Egypte.xlsx",
+          "url": "sources/Formule%20projet%20Egypte.xlsx",
+          "page": null
+        },
+        {
+          "file": "sources/Offer july 2026-  ELSALHY - EGYPTE.pdf",
+          "url": "sources/Offer%20july%202026-%20%20ELSALHY%20-%20EGYPTE.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/Offer June 2026 ELSALHY - EGYPTE .pdf",
+          "url": "sources/Offer%20June%202026%20ELSALHY%20-%20EGYPTE%20.pdf#page=1",
+          "page": 1
+        }
+      ],
+      "provisional_rank": 7,
+      "original_excel_rows": [
+        [
+          "CONSTITUANTS ANALYTIQUES ",
+          null,
+          null
+        ],
+        [
+          "Matière Grasse",
+          17,
+          "%"
+        ],
+        [
+          "Protéine",
+          21,
+          "%"
+        ],
+        [
+          "Matière Minérale",
+          7,
+          "%"
+        ],
+        [
+          "Calcium",
+          0.8,
+          "%"
+        ],
+        [
+          "Phosphore",
+          0.7,
+          "%"
+        ],
+        [
+          "Sodium",
+          0.6,
+          "%"
+        ],
+        [
+          "Lactose",
+          41,
+          "%"
+        ],
+        [
+          "ANTIOXYGENES ",
+          null,
+          null
+        ],
+        [
+          "E321 BHT",
+          30,
+          "mg"
+        ],
+        [
+          "VITAMINES",
+          null,
+          null
+        ],
+        [
+          "3a672 Vitamine A",
+          25000,
+          "UI"
+        ],
+        [
+          "3a671 Vitamine D3",
+          5000,
+          "UI"
+        ],
+        [
+          "3a700i Vitamine E",
+          225,
+          "UI"
+        ],
+        [
+          "3a300 Vitamine C",
+          450,
+          "mg"
+        ],
+        [
+          "3a711 Vitamine K3 (MNB)",
+          6,
+          "mg"
+        ],
+        [
+          "3a821 Vitamine B1 (Thia. mono)",
+          16,
+          "mg"
+        ],
+        [
+          "3a825i Vitamine B2 (Riboflavine)",
+          16,
+          "PPM"
+        ],
+        [
+          "3a315 Niacinamide",
+          50,
+          "mg"
+        ],
+        [
+          "3a841 Vitamine B5 (Pantothénate Ca)",
+          50,
+          "mg"
+        ],
+        [
+          "3a831Vitamine B6 (Pyridoxine) ",
+          8,
+          "mg"
+        ],
+        [
+          "3a880 Vitamine B8 (Biotine)",
+          0.2,
+          "mg"
+        ],
+        [
+          "3a316 Vitamine B9 (Ac.folique)",
+          1,
+          "mg"
+        ],
+        [
+          "3a835 Vitamine B12 (Cyanocobalamine)",
+          34,
+          "mg"
+        ],
+        [
+          "3a890 Chlorure de choline",
+          1000,
+          "mg"
+        ],
+        [
+          "OLIGO ELEMENTS ",
+          null,
+          null
+        ],
+        [
+          "3b103 Fer (Sulfate)",
+          100,
+          "mg"
+        ],
+        [
+          "3b405 Cuivre (Sulfate)",
+          30,
+          "mg"
+        ],
+        [
+          "3b603 Zinc (Oxyde)",
+          150,
+          "mg"
+        ],
+        [
+          "3b503 Manganèse (Sulfate)",
+          75,
+          "mg"
+        ],
+        [
+          "3b201 Iode (Iodure potassium)",
+          1.5,
+          "mg"
+        ],
+        [
+          "3b801 Sélénium (Sélénite Na)",
+          0.45,
+          "mg"
+        ],
+        [
+          "STABILISATEURS DE LA FLORE INTESTINALE ",
+          null,
+          null
+        ],
+        [
+          "4b1700i B licheni. B subtilis",
+          1.3,
+          "10^9 UFC"
+        ],
+        [
+          "4b1708 Enterococcus lactis",
+          1,
+          "10^9 UFC"
+        ]
+      ]
+    },
+    {
+      "id": "premium30",
+      "name": "NutriCalf Premium 30",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": 30,
+      "protein_pct": 21,
+      "fat_pct": 17,
+      "ash_pct": 7,
+      "fibre_pct": 0.1,
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 4",
+      "ingredients": "Whey, SMP, palm/coconut oils, hydrolysed wheat gluten, soy protein concentrate, calcium butyrate, calcium carbonate",
+      "notes": "3 probiotic strains",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=6",
+          "page": 6
+        }
+      ],
+      "provisional_rank": 8,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    },
+    {
+      "id": "mix",
+      "name": "Mix 30 Egypt",
+      "company": "Celtilait / Ouest Elevage",
+      "smp_pct": 30,
+      "protein_pct": "≥21",
+      "fat_pct": "≥17",
+      "ash_pct": 9,
+      "fibre_pct": 0,
+      "calcium_pct": null,
+      "phosphorus_pct": null,
+      "sodium_pct": null,
+      "lactose_pct": 40,
+      "price_eur_t_cfr_july_2026": 2840,
+      "age": "Not specified",
+      "ingredients": "Detailed ingredients not supplied",
+      "notes": "Probiotics stated without strains or counts; quote only.",
+      "sources": [
+        {
+          "file": "sources/Offer july 2026-  ELSALHY - EGYPTE.pdf",
+          "url": "sources/Offer%20july%202026-%20%20ELSALHY%20-%20EGYPTE.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/Offer June 2026 ELSALHY - EGYPTE .pdf",
+          "url": "sources/Offer%20June%202026%20ELSALHY%20-%20EGYPTE%20.pdf#page=1",
+          "page": 1
+        }
+      ],
+      "provisional_rank": 9
+    },
+    {
+      "id": "101",
+      "name": "SmartFeed 101 BT",
+      "company": "Celtilait / Ouest Elevage",
+      "smp_pct": null,
+      "protein_pct": 24,
+      "fat_pct": 19,
+      "ash_pct": 7,
+      "fibre_pct": 0.1,
+      "calcium_pct": 0.7,
+      "phosphorus_pct": 0.5,
+      "sodium_pct": 0.5,
+      "lactose_pct": 38,
+      "price_eur_t_cfr_july_2026": 2188,
+      "age": "Heifers; programme starts day 5",
+      "ingredients": "Whey, palm oil, soy concentrate, wheat protein, coconut oil, skimmed milk, wheat starch, whey permeate, rapeseed oil, wheat flour, yeast products, minerals",
+      "notes": "Quote says 0% SMP but spec lists skimmed milk; unresolved. Acids and oregano oil; no live probiotic confirmed. Mixing programme inconsistent.",
+      "sources": [
+        {
+          "file": "sources/FT SmartFeed 101BT GB.pdf",
+          "url": "sources/FT%20SmartFeed%20101BT%20GB.pdf#page=2",
+          "page": 2
+        },
+        {
+          "file": "sources/Offer july 2026-  ELSALHY - EGYPTE.pdf",
+          "url": "sources/Offer%20july%202026-%20%20ELSALHY%20-%20EGYPTE.pdf#page=1",
+          "page": 1
+        }
+      ],
+      "provisional_rank": 10,
+      "mixing": "See source feeding tables; distinguish g/L water from g/L reconstituted milk.",
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 10000,
+        "E_mg": null,
+        "E_IU": 85,
+        "C_mg": 175
+      }
+    },
+    {
+      "id": "start",
+      "name": "NutriCalf Start",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": null,
+      "protein_pct": 22,
+      "fat_pct": 17,
+      "ash_pct": 7,
+      "fibre_pct": "<0.1",
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 4",
+      "ingredients": "Whey, whey protein concentrate, palm/coconut oils, hydrolysed wheat gluten, soy protein concentrate, calcium butyrate, calcium carbonate",
+      "notes": "3 probiotic strains; SMP not listed",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=8",
+          "page": 8
+        }
+      ],
+      "provisional_rank": 11,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    },
+    {
+      "id": "lactob",
+      "name": "Lactostart-B",
+      "company": "BEWITAL agri",
+      "smp_pct": 0,
+      "protein_pct": 21,
+      "fat_pct": 17,
+      "ash_pct": 8.7,
+      "fibre_pct": 0.1,
+      "calcium_pct": 1.6,
+      "phosphorus_pct": 1,
+      "sodium_pct": 0.0001,
+      "lactose_pct": 40,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Suckling calves; no start day",
+      "ingredients": "Whey 40.5%; partly delactosed whey 24%; vegetable oil 17%; hydrolyzed wheat protein 10%; wheat starch 3%; dextrose 2.5%; premix 3%",
+      "notes": "Sodium 1 mg/kg and B12 34 mg as printed: verify. Registration expiry inferred 2025-11-09; renewal not supplied. Enterococcus 1e9 and Bacillus blend 1.3e9 CFU/kg.",
+      "sources": [
+        {
+          "file": "sources/Lactostart -B.pdf",
+          "url": "sources/Lactostart%20-B.pdf#page=1",
+          "page": 1
+        },
+        {
+          "file": "sources/Lactostart -B.pdf",
+          "url": "sources/Lactostart%20-B.pdf#page=2",
+          "page": 2
+        }
+      ],
+      "provisional_rank": 12,
+      "mixing": "140–160 g/L warm water",
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 5000,
+        "E_mg": 225,
+        "C_mg": 450,
+        "K_mg": 6,
+        "B1_mg": 16,
+        "B2_mg": 16,
+        "B3_mg": 50,
+        "B5_mg": 40,
+        "B6_mg": 8,
+        "B12_mg_as_printed": 34,
+        "biotin_mg": 0.2,
+        "folic_acid_mg": 1,
+        "choline_mg": 1000,
+        "Fe_mg": 100,
+        "Cu_mg": 30,
+        "Zn_mg": 150,
+        "Mn_mg": 75,
+        "I_mg": 1.5,
+        "Se_mg": 0.45
+      }
+    },
+    {
+      "id": "standard",
+      "name": "NutriCalf Standard",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": null,
+      "protein_pct": 22,
+      "fat_pct": 16,
+      "ash_pct": 9,
+      "fibre_pct": 0.8,
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 14",
+      "ingredients": "SMP, whey, soybean meal, palm/coconut oils, whey permeate, calcium carbonate, calcium butyrate",
+      "notes": "2 Bacillus strains; SMP amount not declared",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=10",
+          "page": 10
+        }
+      ],
+      "provisional_rank": 13,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    },
+    {
+      "id": "regular",
+      "name": "NutriCalf Regular",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": null,
+      "protein_pct": 23,
+      "fat_pct": 12,
+      "ash_pct": 9,
+      "fibre_pct": 1.2,
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 21",
+      "ingredients": "Whey, palm/coconut oils, whey permeate, calcium carbonate, soybean meal",
+      "notes": "No probiotic or butyrate listed",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=12",
+          "page": 12
+        }
+      ],
+      "provisional_rank": 14,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    },
+    {
+      "id": "plus",
+      "name": "NutriCalf Plus",
+      "company": "LITAMILK / Nutrik",
+      "smp_pct": null,
+      "protein_pct": 23,
+      "fat_pct": 12,
+      "ash_pct": 9,
+      "fibre_pct": 2,
+      "calcium_pct": 0.9,
+      "phosphorus_pct": 0.6,
+      "sodium_pct": 0.5,
+      "lactose_pct": null,
+      "price_eur_t_cfr_july_2026": null,
+      "age": "Day 21",
+      "ingredients": "Linseed flour, whey, soy flour, whey permeate, palm/coconut oils, calcium carbonate",
+      "notes": "No probiotic or butyrate listed",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=14",
+          "page": 14
+        }
+      ],
+      "provisional_rank": 15,
+      "micronutrients_per_kg": {
+        "A_IU": 25000,
+        "D3_IU": 7500,
+        "E_mg": 250,
+        "C_mg": 300,
+        "K3_mg": 2,
+        "B1_mg": 5,
+        "B2_mg": 8,
+        "B6_mg": 5,
+        "biotin_mcg": 50,
+        "B12_mcg": 40,
+        "Fe_mg": 100,
+        "Mn_mg": 30,
+        "Cu_mg": 10,
+        "Se_mg": 0.4,
+        "Zn_mg": 65,
+        "I_mg": 1,
+        "lysine_pct": 1.6,
+        "methionine_pct": 0.2
+      },
+      "mixing": "125–140 g/L water; 45–50°C for Super 50/Premium 40, 50°C others; feeding 40–45°C; 25 kg; 12 months."
+    }
+  ],
+  "excluded": [
+    {
+      "name": "NutriLamb 40",
+      "reason": "Lamb-specific",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=16",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "name": "Nutripig",
+      "reason": "Feed supplement, not direct calf milk replacer",
+      "sources": [
+        {
+          "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+          "url": "sources/Spec_A4_2_EN_RENEW%202024-10-28%20perziurai%20visi%20KOREG2-1.pdf#page=18",
+          "page": 18
+        }
+      ]
+    }
+  ],
+  "commercial": {
+    "currency": "EUR",
+    "incoterm": "CFR Alexandria",
+    "minimum_tons": 24,
+    "container": "40 ft / 24 t palletized",
+    "pack_kg": [
+      20,
+      25
+    ],
+    "shelf_life_months": 12,
+    "payment": "Irrevocable and confirmed documentary credit",
+    "june_prices": {
+      "project": 2560,
+      "mix": 2790
+    },
+    "sources": [
+      {
+        "file": "sources/Offer June 2026 ELSALHY - EGYPTE .pdf",
+        "url": "sources/Offer%20June%202026%20ELSALHY%20-%20EGYPTE%20.pdf#page=1",
+        "page": 1
+      },
+      {
+        "file": "sources/Offer july 2026-  ELSALHY - EGYPTE.pdf",
+        "url": "sources/Offer%20july%202026-%20%20ELSALHY%20-%20EGYPTE.pdf#page=1",
+        "page": 1
+      }
+    ]
+  },
+  "registration": {
+    "source": {
+      "file": "sources/Lactostart Premium.pdf",
+      "url": "sources/Lactostart%20Premium.pdf#page=2",
+      "page": 2
+    },
+    "historical_conditions": "Dairy protein ≥60% of total protein; cereals ≤10% dry matter; free fatty acids ≤1%; total bacteria ≤30,000 cells/g; free of E. coli and Salmonella; solubility ≥80%; fat globules 2–3 µm maximum. Confirm current applicability."
+  },
+  "source_manifest": [
+    {
+      "file": "sources/3049054 FT SmartFeed First GB.pdf",
+      "sha256": "b51b745b6cc0c8a3f29a691a98c061355cc62a3bb014ae9797df5eff6426104e"
+    },
+    {
+      "file": "sources/FT SmartFeed 101BT GB.pdf",
+      "sha256": "ee0a46b77855d1fe5a99573e22caff563d4316b41e58be1ad19ad91badb9aeea"
+    },
+    {
+      "file": "sources/FT Smartfeed Celtilait MB GB.pdf",
+      "sha256": "d78b48c3f065652e1614325b2f96caf2fe4e6c58d5f6e35366cd7846d5cf82d1"
+    },
+    {
+      "file": "sources/FT Smartfeed Celtilait SmartBoost GB.pdf",
+      "sha256": "17983f3811dbab25364490724a243891204f9e02ac194abf8b84eb0ab5cce233"
+    },
+    {
+      "file": "sources/Formule projet Egypte.xlsx",
+      "sha256": "8c2af3f2cd520a4900699b4d5b8c45d2c16be77b8f6bf2336213b07731cd34c5"
+    },
+    {
+      "file": "sources/Lactostart -B.pdf",
+      "sha256": "53c646d97a2856ae6aaa95f9c9b01961c156f881c3912d3124c35e11ec76be05"
+    },
+    {
+      "file": "sources/Lactostart Premium.pdf",
+      "sha256": "33f39f8676f23bf494f56d61229c890a587311085474bf09823f9fe9a029c7b7"
+    },
+    {
+      "file": "sources/Offer June 2026 ELSALHY - EGYPTE .pdf",
+      "sha256": "d8f972ad9181bda4faf4da0dbd1d351eb7e6320d04546ed260adf39718b40ae2"
+    },
+    {
+      "file": "sources/Offer july 2026-  ELSALHY - EGYPTE.pdf",
+      "sha256": "14b1f9902fd6d1d991fbd4e60e406ae2fec4c7febc0a46b6953a1d064ed25f2f"
+    },
+    {
+      "file": "sources/Spec_A4_2_EN_RENEW 2024-10-28 perziurai visi KOREG2-1.pdf",
+      "sha256": "29400550ddfeb3db3b4abaa0fd7b1aa3583b2a322b1d1943a2e0e9c85832f5b5"
+    }
+  ]
+}
